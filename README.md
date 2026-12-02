@@ -2,7 +2,7 @@
   <img src="CodeHub-Frontend/public/CodeHub-Logo-nobg.png" alt="CodeHub Logo" >
   <h1>CodeHub Application</h1>
   <p><strong>A comprehensive platform for developers to share, discover, and collaborate on code snippets</strong></p>
-  <p><em>Developed by: Nguyen Tran Gia Si | Updated: July 18, 2025</em></p>
+  <p><em>Developed by: Nguyen Tran Gia Si | Updated: Dec 02, 2026</em></p>
 </div>
 
 <p align="center">
